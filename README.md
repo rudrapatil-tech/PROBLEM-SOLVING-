@@ -22,14 +22,8 @@ This repository represents my journey of learning C programming, strengthening m
 - Print Your Name
 - Add Two Numbers
 - Subtract Two Numbers
-- Multiply Two Numbers
-- Divide Two Numbers
 - Calculate Area of Circle
-- Calculate Area of Rectangle
-- Calculate Simple Interest
-- Swap Two Numbers
 - Calculate Average of Numbers
-- Convert Celsius to Fahrenheit
 
 2. Operators
 
@@ -195,3 +189,4 @@ This repository is a record of my consistency, learning, experiments, and progre
 | 02 | 28-12-2026 | Print Your Name | Basics | Easy | 5 min | O(1) | O(1) | [View](C/01-Basics/02-print-your-name.c) |
 | 03 | 28-12-2026 | Add Two Numbers | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/03-add-two-numbers.c) |
 | 04 | 28-12-2026 | Area of Circle | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/04-area-of-circle.c) |
+| 05 | 28-12-2026 | Subtract Two Numbers | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/04-subtract-two-numbers.c) |
