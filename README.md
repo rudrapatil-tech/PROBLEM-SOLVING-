@@ -115,7 +115,6 @@ This section tracks my daily coding practice and problem-solving progress.
 
 | No. | Date | Problem | Language | Topic | Difficulty | Time | Space |
 |---|---|---|---|---|---|---|---|
-| 1 | YYYY-MM-DD | Problem Name | C | Basics | Easy | O(1) | O(1) |
 
 ## 📊 Progress Summary
 
@@ -127,10 +126,6 @@ This section tracks my daily coding practice and problem-solving progress.
 ## 📆 Daily Learning Log
 
 | Date | Topics Practiced | Problems Solved |
-|---|---|---|
-| YYYY-MM-DD | Basics of C | 0 |
-
----
 
 
 
