@@ -112,7 +112,7 @@ This repository is a record of my consistency, learning, experiments, and progre
 
 | No. | Date | Problem | Topic | Difficulty | Time Taken | Time Complexity | Space Complexity | Solution |
 |---|---|---|---|---|---|---|---|---|
-| 01 | 05-09-2026 | Hello World | Basics | Easy | 5 min | O(1) | O(1) | [View](C/01-Basics/01-hello-world.c) |
-| 02 | 07-09-2026 | Print Your Name | Basics | Easy | 5 min | O(1) | O(1) | [View](C/01-Basics/02-print-your-name.c) |
-| 03 | 10-09-2026 | Add Two Numbers | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/03-add-two-numbers.c) |
-| 04 | 15-09-2026 | Area of Circle | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/04-area-of-circle.c) |
+| 01 | 28-12-2026 | Hello World | Basics | Easy | 5 min | O(1) | O(1) | [View](C/01-Basics/01-hello-world.c) |
+| 02 | 28-12-2026 | Print Your Name | Basics | Easy | 5 min | O(1) | O(1) | [View](C/01-Basics/02-print-your-name.c) |
+| 03 | 28-12-2026 | Add Two Numbers | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/03-add-two-numbers.c) |
+| 04 | 28-12-2026 | Area of Circle | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/04-area-of-circle.c) |
