@@ -14,68 +14,147 @@ This repository represents my journey of learning C programming, strengthening m
 - Learn to write clean, readable, and structured code.
 - Develop confidence in solving programming problems.
 
-## 📚 Topics Covered
+💻 C Programming – Topics & Programs Practiced
 
-### 01. Basics of C
-- Introduction to C programming
-- Structure of a C program
-- Keywords and identifiers
-- Variables and constants
-- Data types
-- Input and output functions
+1. Basics of C
 
-### 02. Operators
-- Arithmetic operators
-- Relational operators
-- Logical operators
-- Assignment operators
-- Increment and decrement operators
-- Bitwise operators
+- Hello World Program
+- Print Your Name
+- Add Two Numbers
+- Subtract Two Numbers
+- Multiply Two Numbers
+- Divide Two Numbers
+- Calculate Area of Circle
+- Calculate Area of Rectangle
+- Calculate Simple Interest
+- Swap Two Numbers
+- Calculate Average of Numbers
+- Convert Celsius to Fahrenheit
 
-### 03. Conditional Statements
-- if statement
-- if-else statement
-- Nested if-else
-- else-if ladder
-- switch statement
+2. Operators
 
-### 04. Loops
-- for loop
-- while loop
-- do-while loop
-- Nested loops
-- break and continue
+- Arithmetic Operators
+- Relational Operators
+- Logical Operators
+- Assignment Operators
+- Increment and Decrement Operators
+- Bitwise Operators
+- Conditional (Ternary) Operator
+- Find Remainder Using Modulus
+- Check Even or Odd Using Modulus
+- Demonstrate Operator Precedence
+- Demonstrate Operator Associativity
 
-### 05. Pattern Programming
-- Star patterns
-- Number patterns
-- Alphabet patterns
-- Pyramid patterns
+3. Conditional Statements
 
-### 06. Functions
-- Function declaration
-- Function definition
-- Function calling
-- Arguments and return values
-- Recursion
+- Check Even or Odd
+- Find Largest of Two Numbers
+- Find Largest of Three Numbers
+- Check Positive, Negative or Zero
+- Check Leap Year
+- Grade Calculator
+- Simple Calculator Using Switch
+- Check Vowel or Consonant
+- Check Divisibility by 5 and 11
+- Check Eligibility Based on Age
+- Find Profit or Loss
+- Check Character Type
 
-### 07. Arrays
-- One-dimensional arrays
-- Two-dimensional arrays
-- Array traversal
-- Searching and sorting
+4. Loops
 
-### 08. Strings
-- String declaration
-- String input and output
-- String functions
-- String manipulation
+- Print Numbers from 1 to N
+- Print Numbers from N to 1
+- Print Even Numbers
+- Print Odd Numbers
+- Sum of First N Natural Numbers
+- Multiplication Table
+- Factorial of a Number
+- Reverse a Number
+- Count Digits of a Number
+- Sum of Digits of a Number
+- Check Palindrome Number
+- Check Prime Number
+- Print Fibonacci Series
+- Find Power of a Number
+- Check Armstrong Number
 
-### 09. Pointers
-- Introduction to pointers
-- Pointer declaration
-- Pointer operations
-- Pointers and arrays
+5. Pattern Programming
+
+- Square Star Pattern
+- Rectangle Star Pattern
+- Right-Angled Triangle Pattern
+- Inverted Right-Angled Triangle
+- Pyramid Pattern
+- Inverted Pyramid Pattern
+- Diamond Pattern
+- Hollow Square Pattern
+- Number Triangle Pattern
+- Floyd's Triangle
+- Binary Number Pattern
+- Alphabet Triangle Pattern
+
+6. Functions
+
+- Function Without Arguments and Without Return Value
+- Function With Arguments and Without Return Value
+- Function Without Arguments and With Return Value
+- Function With Arguments and With Return Value
+- Addition Using Function
+- Find Maximum Using Function
+- Factorial Using Function
+- Prime Number Using Function
+- Recursive Function
+- Fibonacci Using Recursion
+
+7. Arrays
+
+- Declare and Initialize an Array
+- Print Array Elements
+- Find Sum of Array Elements
+- Find Average of Array Elements
+- Find Largest Element in an Array
+- Find Smallest Element in an Array
+- Search an Element in an Array
+- Count Even and Odd Elements
+- Reverse an Array
+- Sort an Array
+- Copy One Array to Another
+- Merge Two Arrays
+- Two-Dimensional Array
+- Matrix Addition
+- Matrix Multiplication
+
+8. Strings
+
+- Declare and Initialize a String
+- Read and Print a String
+- Find String Length
+- Copy a String
+- Compare Two Strings
+- Concatenate Two Strings
+- Reverse a String
+- Check Palindrome String
+- Count Vowels and Consonants
+- Count Words in a String
+- Count Characters in a String
+- Convert Lowercase to Uppercase
+- Convert Uppercase to Lowercase
+
+9. Pointers
+
+- Declare and Initialize a Pointer
+- Access Value Using Pointer
+- Print Address of a Variable
+- Pointer Arithmetic
+- Swap Two Numbers Using Pointers
+- Pointers and Arrays
+- Pointers and Functions
+- Pointer to Pointer
+- Array of Pointers
+
+---
+
+Learning Philosophy: Consistency over perfection. One problem at a time. 🚀
 
 ## 🛠️ Technologies Used
 
