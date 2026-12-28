@@ -23,7 +23,7 @@ This repository represents my journey of learning C programming, strengthening m
 - Add Two Numbers
 - Subtract Two Numbers
 - Calculate Area of Circle
-- Calculate Average of Numbers
+  
 
 2. Operators
 
@@ -34,10 +34,9 @@ This repository represents my journey of learning C programming, strengthening m
 - Increment and Decrement Operators
 - Bitwise Operators
 - Conditional (Ternary) Operator
-- Find Remainder Using Modulus
-- Check Even or Odd Using Modulus
-- Demonstrate Operator Precedence
-- Demonstrate Operator Associativity
+
+- Check Even or Odd Numbee
+
 
 3. Conditional Statements
 
@@ -49,14 +48,12 @@ This repository represents my journey of learning C programming, strengthening m
 - Grade Calculator
 - Simple Calculator Using Switch
 - Check Vowel or Consonant
-- Check Divisibility by 5 and 11
+- Check Divisibility by 3 and 5
 - Check Eligibility Based on Age
 - Find Profit or Loss
-- Check Character Type
 
 4. Loops
 
-- Print Numbers from 1 to N
 - Print Numbers from N to 1
 - Print Even Numbers
 - Print Odd Numbers
