@@ -106,3 +106,31 @@ This repository is a record of my consistency, learning, experiments, and progre
 ---
 
 **Learning Every Day | Solving Problems | Building My Future 🚀**
+
+---
+
+# 📅 Solved Problems Tracker
+
+This section tracks my daily coding practice and problem-solving progress.
+
+| No. | Date | Problem | Language | Topic | Difficulty | Time | Space |
+|---|---|---|---|---|---|---|---|
+| 1 | YYYY-MM-DD | Problem Name | C | Basics | Easy | O(1) | O(1) |
+
+## 📊 Progress Summary
+
+- Total Problems Solved: 0
+- Programming Language: C
+- Current Level: Beginner
+- Current Focus: C Programming Fundamentals
+
+## 📆 Daily Learning Log
+
+| Date | Topics Practiced | Problems Solved |
+|---|---|---|
+| YYYY-MM-DD | Basics of C | 0 |
+
+---
+
+
+
