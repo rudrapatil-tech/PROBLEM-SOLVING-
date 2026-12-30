@@ -164,3 +164,8 @@ This repository is a record of my consistency, learning, experiments, and progre
 | 03 | 28-12-2026 | Add Two Numbers | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/03-add-two-numbers.c) |
 | 04 | 28-12-2026 | Area of Circle | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/04-area-of-circle.c) |
 | 05 | 28-12-2026 | Subtract Two Numbers | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/04-subtract-two-numbers.c) |
+| 06 | 30-12-2026 | Arithmetic Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/1.arithmetic_operators.c) |
+| 07 | 30-12-2026 | Increment and Decrement Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/2.increment_decrement.c) |
+| 08 | 30-12-2026 | Assignment Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/3.assignment_operators.c) |
+| 09 | 30-12-2026 | Logical Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/4.logical_operators.c) |
+| 10 | 30-12-2026 | Relational Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/5.relational_operators.c) |
