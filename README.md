@@ -32,25 +32,17 @@ This repository represents my journey of learning C programming, strengthening m
 - Logical Operators
 - Assignment Operators
 - Increment and Decrement Operators
-- Bitwise Operators
-- Conditional (Ternary) Operator
-
-- Check Even or Odd Numbee
 
 
 3. Conditional Statements
 
-- Check Even or Odd
-- Find Largest of Two Numbers
+
 - Find Largest of Three Numbers
 - Check Positive, Negative or Zero
 - Check Leap Year
-- Grade Calculator
-- Simple Calculator Using Switch
-- Check Vowel or Consonant
+- Grade Calculator 
 - Check Divisibility by 3 and 5
-- Check Eligibility Based on Age
-- Find Profit or Loss
+
 
 4. Loops
 
@@ -68,23 +60,8 @@ This repository represents my journey of learning C programming, strengthening m
 - Print Fibonacci Series
 - Find Power of a Number
 - Check Armstrong Number
-
-5. Pattern Programming
-
-- Square Star Pattern
-- Rectangle Star Pattern
-- Right-Angled Triangle Pattern
-- Inverted Right-Angled Triangle
-- Pyramid Pattern
-- Inverted Pyramid Pattern
-- Diamond Pattern
-- Hollow Square Pattern
-- Number Triangle Pattern
-- Floyd's Triangle
-- Binary Number Pattern
-- Alphabet Triangle Pattern
-
-6. Functions
+ 
+5. Functions
 
 - Function Without Arguments and Without Return Value
 - Function With Arguments and Without Return Value
@@ -97,7 +74,7 @@ This repository represents my journey of learning C programming, strengthening m
 - Recursive Function
 - Fibonacci Using Recursion
 
-7. Arrays
+6. Arrays
 
 - Declare and Initialize an Array
 - Print Array Elements
@@ -115,7 +92,7 @@ This repository represents my journey of learning C programming, strengthening m
 - Matrix Addition
 - Matrix Multiplication
 
-8. Strings
+7. Strings
 
 - Declare and Initialize a String
 - Read and Print a String
@@ -131,7 +108,7 @@ This repository represents my journey of learning C programming, strengthening m
 - Convert Lowercase to Uppercase
 - Convert Uppercase to Lowercase
 
-9. Pointers
+8. Pointers
 
 - Declare and Initialize a Pointer
 - Access Value Using Pointer
