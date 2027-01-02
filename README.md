@@ -1,8 +1,4 @@
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Welcome+to+My+Coding+Journey;Learning+C+Programming;Practicing+Problem+Solving;Building+My+Programming+Skills" alt="Typing SVG" />
-</p>
-
 💻 C Programming – Problem Solving Journey
 
 Welcome to my problem-solving repository! This repository contains my coding practice, C programming solutions, and progress as I develop my programming and logical thinking skills.
