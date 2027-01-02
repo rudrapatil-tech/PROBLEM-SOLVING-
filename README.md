@@ -52,15 +52,7 @@ This repository represents my journey of learning C programming, strengthening m
 - Sum of First N Natural Numbers
 - Multiplication Table
 - Factorial of a Number
-- Reverse a Number
-- Count Digits of a Number
-- Sum of Digits of a Number
-- Check Palindrome Number
-- Check Prime Number
-- Print Fibonacci Series
-- Find Power of a Number
-- Check Armstrong Number
- 
+
 5. Functions
 
 - Function Without Arguments and Without Return Value
@@ -169,3 +161,14 @@ This repository is a record of my consistency, learning, experiments, and progre
 | 08 | 30-12-2026 | Assignment Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/3.assignment_operators.c) |
 | 09 | 30-12-2026 | Logical Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/4.logical_operators.c) |
 | 10 | 30-12-2026 | Relational Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/5.relational_operators.c) |
+| 11 | 01-01-2027 | Find Largest of Three Numbers | Conditional Statements | Easy | 10 min | O(1) | O(1) | View |
+| 12 | 01-01-2027 | Check Positive, Negative or Zero | Conditional Statements | Easy | 10 min | O(1) | O(1) | View |
+| 13 | 01-01-2027 | Check Leap Year | Conditional Statements | Easy | 10 min | O(1) | O(1) | View |
+| 14 | 01-01-2027 | Grade Calculator | Conditional Statements | Easy | 10 min | O(1) | O(1) | View |
+| 15 | 01-01-2027 | Check Divisibility by 3 and 5 | Conditional Statements | Easy | 10 min | O(1) | O(1) | View |
+| 16 | 02-01-2027 | Print Numbers from N to 1 | Loops | Easy | 10 min | O(n) | O(1) | View |
+| 17 | 02-01-2027 | Print Even Numbers | Loops | Easy | 10 min | O(n) | O(1) | View |
+| 18 | 02-01-2027 | Print Odd Numbers | Loops | Easy | 10 min | O(n) | O(1) | View |
+| 19 | 02-01-2027 | Sum of First N Natural Numbers | Loops | Easy | 10 min | O(n) | O(1) | View |
+| 20 | 02-01-2027 | Multiplication Table | Loops | Easy | 10 min | O(n) | O(1) | View |
+| 21 | 02-01-2027 | Factorial of a Number | Loops | Easy | 10 min | O(n) | O(1) | View |
