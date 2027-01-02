@@ -148,16 +148,31 @@ problem-solving/
 - Array of Pointers
 
 ---
+📊 Solved Problems Tracker
 
-📈 Solved Problems Tracker
-
-No.| Date| Problem| Language| Topic| Difficulty| Time Taken| Time Complexity| Space Complexity| Solution
-01| 28-12-2026 | Hello World| C| Basics| Easy| —| O(1)| O(1)| "View" (C/01-Basics/01-hello-world.c)
-02| 28-12-2026 | Print Your Name| C| Basics| Easy| —| O(1)| O(1)| "View" (C/01-Basics/02-print-your-name.c)
-03| 28-12-2026 | Add Two Numbers| C| Basics| Easy| —| O(1)| O(1)| "View" (C/01-Basics/03-add-two-numbers.c)
-
-Update the date and time taken with your actual records. Add a new row whenever you complete another program.
-
+No.| Date| Problem Name| Language| Topic| Difficulty| Time Taken| Solution
+01| 26-12-2026| Hello World| C| Basics| Easy| 5 min| "View" (C/01-Basics/01-hello-world.c)
+02| 26-12-2026| Print Your Name| C| Basics| Easy| 5 min| "View" (C/01-Basics/02-print-your-name.c)
+03| 26-12-2026| Add Two Numbers| C| Basics| Easy| 10 min| "View" (C/01-Basics/03-add-two-numbers.c)
+04| 26-12-2026| Area of Circle| C| Basics| Easy| 10 min| "View" (C/01-Basics/04-area-of-circle.c)
+05| 26-12-2026| Subtract Two Numbers| C| Basics| Easy| 10 min| "View" (C/01-Basics/05-subtract-two-numbers.c)
+06| 27-12-2026| Arithmetic Operators| C| Operators| Easy| 10 min| "View" (02 operators/1.arithmetic_operators.c)
+07| 27-12-2026| Increment and Decrement| C| Operators| Easy| 10 min| "View" (02 operators/2.increment_decrement.c)
+08| 27-12-2026| Assignment Operators| C| Operators| Easy| 10 min| "View" (02 operators/3.assignment_operators.c)
+09| 27-12-2026| Logical Operators| C| Operators| Easy| 15 min| "View" (02 operators/4.logical_operators.c)
+10| 27-12-2026| Relational Operators| C| Operators| Easy| 10 min| "View" (02 operators/5.relational_operators.c)
+11| 28-12-2026| Largest of Three Numbers| C| Conditional Statements| Easy| 15 min| "View" (03 Conditional Statements/01_largest_of_three.c)
+12| 28-12-2026| Positive, Negative or Zero| C| Conditional Statements| Easy| 10 min| "View" (03 Conditional Statements/02_positive_negative_zero.c)
+13| 28-12-2026| Leap Year| C| Conditional Statements| Easy| 15 min| "View" (03 Conditional Statements/03_leap_year.c)
+14| 28-12-2026| Grade Calculator| C| Conditional Statements| Easy| 15 min| "View" (03 Conditional Statements/04_grade_calculator.c)
+15| 28-12-2026| Divisibility by 3 and 5| C| Conditional Statements| Easy| 10 min| "View" (03 Conditional Statements/05_divisibility_by_3_and_5.c)
+16| 02-01-2027| Print Numbers N to 1| C| Loops| Easy| 10 min| "View" (04-loops/01-print-numbers-n-to-1.c)
+17| 02-01-2027| Print Even Numbers| C| Loops| Easy| 10 min| "View" (04-loops/02-print-even-numbers.c)
+18| 02-01-2027| Print Odd Numbers| C| Loops| Easy| 10 min| "View" (04-loops/03-print-odd-numbers.c)
+19| 02-01-2027| Sum of N Natural Numbers| C| Loops| Easy| 15 min| "View" (04-loops/04-sum-of-n-natural-numbers.c)
+20| 02-01-2027| Multiplication Table| C| Loops| Easy| 10 min| "View" (04-loops/05-multiplication-table.c)
+21| 02-01-2027| Factorial of a Number| C| Loops| Easy| 15 min| "View" (04-loops/06-factorial-of-a-number.c)
+ 
 ---
 
 📖 My Learning Journey
