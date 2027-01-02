@@ -1,20 +1,25 @@
+💻 C Programming – Problem Solving
 
-# 💻 C Programming – Problem Solving
+A collection of C programs that I solve while learning programming, improving my logical thinking, and developing problem-solving skills.
 
-Welcome to my C Programming repository!
+Started: 28 December 2026
+Language: C
+Platform: GitHub
+Device: Android
 
-This repository represents my journey of learning C programming, strengthening my programming fundamentals, and developing problem-solving skills. As a Computer Science and Engineering student, I created this repository to document my coding practice, understand programming concepts, and track my progress as I grow as a programmer.
+---
 
-## 🎯 Repository Objectives
+🎯 Learning Objectives
 
-- Build strong programming fundamentals.
-- Improve logical and analytical thinking.
 - Understand concepts through practical implementation.
 - Practice coding consistently.
 - Learn to write clean, readable, and structured code.
 - Develop confidence in solving programming problems.
+- Improve logical and analytical thinking.
 
-💻 C Programming – Topics & Programs Practiced
+---
+
+📚 C Programming – Topics & Programs Practiced
 
 1. Basics of C
 
@@ -23,7 +28,6 @@ This repository represents my journey of learning C programming, strengthening m
 - Add Two Numbers
 - Subtract Two Numbers
 - Calculate Area of Circle
-  
 
 2. Operators
 
@@ -33,16 +37,13 @@ This repository represents my journey of learning C programming, strengthening m
 - Assignment Operators
 - Increment and Decrement Operators
 
-
 3. Conditional Statements
-
 
 - Find Largest of Three Numbers
 - Check Positive, Negative or Zero
 - Check Leap Year
-- Grade Calculator 
+- Grade Calculator
 - Check Divisibility by 3 and 5
-
 
 4. Loops
 
@@ -52,6 +53,14 @@ This repository represents my journey of learning C programming, strengthening m
 - Sum of First N Natural Numbers
 - Multiplication Table
 - Factorial of a Number
+- Reverse a Number
+- Count Digits of a Number
+- Sum of Digits of a Number
+- Check Palindrome Number
+- Check Prime Number
+- Print Fibonacci Series
+- Find Power of a Number
+- Check Armstrong Number
 
 5. Functions
 
@@ -61,44 +70,22 @@ This repository represents my journey of learning C programming, strengthening m
 - Function With Arguments and With Return Value
 - Addition Using Function
 - Find Maximum Using Function
-- Factorial Using Function
-- Prime Number Using Function
-- Recursive Function
-- Fibonacci Using Recursion
 
 6. Arrays
 
-- Declare and Initialize an Array
+- Array Declaration and Initialization
 - Print Array Elements
-- Find Sum of Array Elements
-- Find Average of Array Elements
-- Find Largest Element in an Array
-- Find Smallest Element in an Array
-- Search an Element in an Array
-- Count Even and Odd Elements
-- Reverse an Array
-- Sort an Array
-- Copy One Array to Another
-- Merge Two Arrays
-- Two-Dimensional Array
-- Matrix Addition
-- Matrix Multiplication
+- Sum of Array Elements
+- Find Largest Element in Array
+- Find Smallest Element in Array
 
 7. Strings
 
-- Declare and Initialize a String
-- Read and Print a String
+- String Input and Output
 - Find String Length
 - Copy a String
 - Compare Two Strings
-- Concatenate Two Strings
 - Reverse a String
-- Check Palindrome String
-- Count Vowels and Consonants
-- Count Words in a String
-- Count Characters in a String
-- Convert Lowercase to Uppercase
-- Convert Uppercase to Lowercase
 
 8. Pointers
 
@@ -114,21 +101,47 @@ This repository represents my journey of learning C programming, strengthening m
 
 ---
 
-Learning Philosophy: Consistency over perfection. One problem at a time. 🚀
+📊 C Programming – Problem Solving Tracker
 
-## 🛠️ Technologies Used
+No.| Date| Problem| Topic| Difficulty| Time Taken| Time Complexity| Space Complexity| Solution
+01| 28-12-2026| Hello World| Basics| Easy| 5 min| O(1)| O(1)| "View" (./01%20basics/hello_world.c)
+02| 28-12-2026| Print Your Name| Basics| Easy| 5 min| O(1)| O(1)| "View" (./01%20basics/print_name.c)
+03| 28-12-2026| Add Two Numbers| Basics| Easy| 10 min| O(1)| O(1)| "View" (./01%20basics/add_two_numbers.c)
+04| 28-12-2026| Area of Circle| Basics| Easy| 10 min| O(1)| O(1)| "View" (./01%20basics/area_of_circle.c)
+05| 28-12-2026| Subtract Two Numbers| Basics| Easy| 10 min| O(1)| O(1)| "View" (./01%20basics/subtract_two_numbers.c)
+06| 30-12-2026| Arithmetic Operators| Operators| Easy| 10 min| O(1)| O(1)| "View" (./02%20Operators/arithmetic_operators.c)
+07| 30-12-2026| Increment and Decrement Operators| Operators| Easy| 10 min| O(1)| O(1)| "View" (./02%20Operators/increment_decrement.c)
+08| 30-12-2026| Assignment Operators| Operators| Easy| 10 min| O(1)| O(1)| "View" (./02%20Operators/assignment_operators.c)
+09| 30-12-2026| Logical Operators| Operators| Easy| 10 min| O(1)| O(1)| "View" (./02%20Operators/logical_operators.c)
+10| 30-12-2026| Relational Operators| Operators| Easy| 10 min| O(1)| O(1)| "View" (./02%20Operators/relational_operators.c)
+11| 02-01-2027| Largest of Three Numbers| Conditional Statements| Easy| —| O(1)| O(1)| "View" (./03%20Conditional%20Statements/01_largest_of_three.c)
+12| 02-01-2027| Positive, Negative or Zero| Conditional Statements| Easy| —| O(1)| O(1)| "View" (./03%20Conditional%20Statements/02_positive_negative_zero.c)
+13| 02-01-2027| Check Leap Year| Conditional Statements| Easy| —| O(1)| O(1)| "View" (./03%20Conditional%20Statements/03_leap_year.c)
+14| 02-01-2027| Grade Calculator| Conditional Statements| Easy| —| O(1)| O(1)| "View" (./03%20Conditional%20Statements/04_grade_calculator.c)
+15| 02-01-2027| Divisibility by 3 and 5| Conditional Statements| Easy| —| O(1)| O(1)| "View" (./03%20Conditional%20Statements/05_divisibility_by_3_and_5.c)
+
+---
+
+🛠️ Technologies Used
 
 - Programming Language: C
 - Code Editor: GitHub
 - Platform: Android
+- Version Control: Git & GitHub
 
-## 📈 My Learning Journey
+---
+
+📈 My Learning Journey
 
 I believe programming is not just about writing code; it is about understanding problems and finding logical solutions.
 
 I focus on solving each problem independently, understanding mistakes, improving my approach, and learning something new from every program.
 
-## 🚀 Future Goals
+Learning Philosophy: Consistency over perfection. One problem at a time. 🚀
+
+---
+
+🚀 Future Goals
 
 - Solve more programming problems.
 - Strengthen data structures and algorithms.
@@ -136,7 +149,9 @@ I focus on solving each problem independently, understanding mistakes, improving
 - Participate in coding challenges and hackathons.
 - Build practical software projects.
 
-## 👩‍💻 About Me
+---
+
+👨‍💻 About Me
 
 I'm a Computer Science and Engineering student passionate about technology, programming, and cybersecurity.
 
@@ -144,25 +159,4 @@ This repository is a record of my consistency, learning, experiments, and progre
 
 ---
 
-**Learning Every Day | Solving Problems | Building My Future 🚀**
-
----
-## 📊 C Programming – Problem Solving Tracker
-
-| No. | Date | Problem | Topic | Difficulty | Time Taken | Time Complexity | Space Complexity | Solution |
-|---|---|---|---|---|---|---|---|---|
-| 01 | 28-12-2026 | Hello World | Basics | Easy | 5 min | O(1) | O(1) | [View](C/01-Basics/01-hello-world.c) |
-| 02 | 28-12-2026 | Print Your Name | Basics | Easy | 5 min | O(1) | O(1) | [View](C/01-Basics/02-print-your-name.c) |
-| 03 | 28-12-2026 | Add Two Numbers | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/03-add-two-numbers.c) |
-| 04 | 28-12-2026 | Area of Circle | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/04-area-of-circle.c) |
-| 05 | 28-12-2026 | Subtract Two Numbers | Basics | Easy | 10 min | O(1) | O(1) | [View](C/01-Basics/04-subtract-two-numbers.c) |
-| 06 | 30-12-2026 | Arithmetic Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/1.arithmetic_operators.c) |
-| 07 | 30-12-2026 | Increment and Decrement Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/2.increment_decrement.c) |
-| 08 | 30-12-2026 | Assignment Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/3.assignment_operators.c) |
-| 09 | 30-12-2026 | Logical Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/4.logical_operators.c) |
-| 10 | 30-12-2026 | Relational Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/5.relational_operators.c) |
-| 11 | 02-01-2027 | Find Largest of Three Numbers | Conditional Statements | Easy | — | O(1) | O(1) | View |
-| 12 | 02-01-2027 | Positive, Negative or Zero | Conditional Statements | Easy | — | O(1) | O(1) | View |
-| 13 | 02-01-2027 | Check Leap Year | Conditional Statements | Easy | — | O(1) | O(1) | View |
-| 14 | 02-01-2027 | Grade Calculator | Conditional Statements | Easy | — | O(1) | O(1) | View |
-| 15 | 02-01-2027 | Divisibility by 3 and 5 | Conditional Statements | Easy | — | O(1) | O(1) | View |
+Learning Every Day | Solving Problems | Building My Future 🚀
