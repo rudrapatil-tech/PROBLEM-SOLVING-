@@ -161,7 +161,7 @@ This repository is a record of my consistency, learning, experiments, and progre
 | 08 | 30-12-2026 | Assignment Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/3.assignment_operators.c) |
 | 09 | 30-12-2026 | Logical Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/4.logical_operators.c) |
 | 10 | 30-12-2026 | Relational Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/5.relational_operators.c) |
-| 11 | 01-01-2027 | Find Largest of Three Numbers | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/01_largest_of_three.c) |
+| 11 | 01-01-2027 | Find Largest of Three Numbers | Conditional Statements | Easy | 10 min | O(1) | O(1) | [View] (03%20Conditional%20Statements/01_largest_of_three.c) |
 | 12 | 01-01-2027 | Check Positive, Negative or Zero | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/02_positive_negative_zero.c) |
 | 13 | 01-01-2027 | Check Leap Year | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/03_leap_year.c) |
 | 14 | 01-01-2027 | Grade Calculator | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/04_grade_calculator.c) |
