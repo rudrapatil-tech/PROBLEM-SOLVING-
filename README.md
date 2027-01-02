@@ -161,14 +161,14 @@ This repository is a record of my consistency, learning, experiments, and progre
 | 08 | 30-12-2026 | Assignment Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/3.assignment_operators.c) |
 | 09 | 30-12-2026 | Logical Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/4.logical_operators.c) |
 | 10 | 30-12-2026 | Relational Operators | Operators | Easy | 10 min | O(1) | O(1) | [View](02%20operators/5.relational_operators.c) |
-| 11 | 01-01-2027 | Find Largest of Three Numbers | Conditional Statements | Easy | 10 min | O(1) | O(1) | [View] (https://github.com/rudrapatil-tech/problem-solving/blob/main/03%20Conditional%20Statements/01_largest_of_three.c) |
-| 12 | 01-01-2027 | Check Positive, Negative or Zero | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/03%20Conditional%20Statements/02_positive_negative_zero.c) |
-| 13 | 01-01-2027 | Check Leap Year | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/03%20Conditional%20Statements/03_leap_year.c) |
-| 14 | 01-01-2027 | Grade Calculator | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/03%20Conditional%20Statements/04_grade_calculator.c) |
-| 15 | 01-01-2027 | Check Divisibility by 3 and 5 | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/03%20Conditional%20Statements/05_divisibility_by_3_and_5.c) |
-| 16 | 02-01-2027 | Print Numbers from N to 1 | Loops | Easy | 10 min | O(n) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/04-loops/01-print-numbers-n-to-1.c) |
-| 17 | 02-01-2027 | Print Even Numbers | Loops | Easy | 10 min | O(n) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/04-loops/02-print-even-numbers.c) |
-| 18 | 02-01-2027 | Print Odd Numbers | Loops | Easy | 10 min | O(n) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/04-loops/03-print-odd-numbers.c) |
-| 19 | 02-01-2027 | Sum of First N Natural Numbers | Loops | Easy | 10 min | O(n) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/04-loops/04-sum-of-n-natural-numbers.c) |
-| 20 | 02-01-2027 | Multiplication Table | Loops | Easy | 10 min | O(n) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/04-loops/05-multiplication-table.c) |
-| 21 | 02-01-2027 | Factorial of a Number | Loops | Easy | 10 min | O(n) | O(1) | "View" (https://github.com/rudrapatil-tech/problem-solving/blob/main/04-loops/06-factorial-of-a-number.c) |
+| 11 | 01-01-2027 | Find Largest of Three Numbers | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/01_largest_of_three.c) |
+| 12 | 01-01-2027 | Check Positive, Negative or Zero | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/02_positive_negative_zero.c) |
+| 13 | 01-01-2027 | Check Leap Year | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/03_leap_year.c) |
+| 14 | 01-01-2027 | Grade Calculator | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/04_grade_calculator.c) |
+| 15 | 01-01-2027 | Check Divisibility by 3 and 5 | Conditional Statements | Easy | 10 min | O(1) | O(1) | "View" (03%20Conditional%20Statements/05_divisibility_by_3_and_5.c) |
+| 16 | 02-01-2027 | Print Numbers from N to 1 | Loops | Easy | 10 min | O(n) | O(1) | "View" (04-loops/01-print-numbers-n-to-1.c) |
+| 17 | 02-01-2027 | Print Even Numbers | Loops | Easy | 10 min | O(n) | O(1) | "View" (04-loops/02-print-even-numbers.c) |
+| 18 | 02-01-2027 | Print Odd Numbers | Loops | Easy | 10 min | O(n) | O(1) | "View" (04-loops/03-print-odd-numbers.c) |
+| 19 | 02-01-2027 | Sum of First N Natural Numbers | Loops | Easy | 10 min | O(n) | O(1) | "View" (04-loops/04-sum-of-n-natural-numbers.c) |
+| 20 | 02-01-2027 | Multiplication Table | Loops | Easy | 10 min | O(n) | O(1) | "View" (04-loops/05-multiplication-table.c) |
+| 21 | 02-01-2027 | Factorial of a Number | Loops | Easy | 10 min | O(n) | O(1) | "View" (04-loops/06-factorial-of-a-number.c) |
